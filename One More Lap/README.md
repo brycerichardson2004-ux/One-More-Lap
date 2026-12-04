@@ -102,14 +102,3 @@
 - Responsive, mobile-first layout
 
 ---
-
-## Getting Started
-
-
-```
-
----
-
-## Project Status
-
-Wireframe stage. Next steps: high-fidelity design, build out the lap pages, wire up the gallery and modal, and add final photos and captions.
