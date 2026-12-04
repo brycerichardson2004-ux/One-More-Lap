@@ -105,14 +105,7 @@
 
 ## Getting Started
 
-```bash
-# Clone the repository
-git clone <your-repo-url>
-cd one-more-lap
 
-# Install dependencies and start the dev server
-npm install
-npm run dev
 ```
 
 ---
